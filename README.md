@@ -69,3 +69,5 @@
 [TIL · GitHub](https://github.com/cheese-flavor/TIL) · [Tech Blog · Tistory](https://cheese-flavor.tistory.com/)
 
 알고리즘, 데이터 엔지니어링, AI 논문 및 개발 학습 기록
+
+[![solved.ac 티어 및 문제 해결 현황](https://mazassumnida.wtf/api/v2/generate_badge?handle=totori0710)](https://solved.ac/profile/totori0710)
